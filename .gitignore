@@ -1,0 +1,19 @@
+__pycache__/
+.venv/
+output/
+
+# Only the reference GeoPackage belongs in Git. Ignore copies and SQLite sidecars.
+*.gpkg*
+!/carchi.gpkg
+*.sqlite*
+*.shp*
+*.dbf
+*.shx
+*.prj
+*.cpg
+*.geojson
+*.gdb/
+*.tif
+*.tiff
+*.qgz
+*.qgs
